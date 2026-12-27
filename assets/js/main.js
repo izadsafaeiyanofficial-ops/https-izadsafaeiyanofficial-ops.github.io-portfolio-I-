@@ -54,7 +54,7 @@
     ['assets/img/hz-04-sofa-trio.jpg', 'Hazfīyāt', 'Keller Theater Frankfurt · 2026'],
     ['assets/img/etwas-22-nasir.jpg', 'Etwas kommt mir bekannt vor', 'Stadttheater Gießen · 2025'],
     ['assets/img/p5-12-tear.jpg', '5 + 1 = 9', 'Dargaz · 2015'],
-    ['assets/img/hz-02-mama-lying.jpg', 'Hazfīyāt', 'Mama & Schima · 2026'],
+    ['assets/img/hz-02-mama-lying.jpg', 'Hazfīyāt', 'Mama & Shima · 2026'],
     ['assets/img/tiger-33-wide.jpg', 'Tiger', 'Dargaz · 2019'],
     ['assets/img/amp-14-scream-5.jpg', 'The Scream Impression', 'Rezvan Festival, Mashhad · 2016']
   ];

@@ -8,30 +8,30 @@ window.SITE = (function () {
       id: 'hazfiyat', title: 'Hazfīyāt', sub: 'Die Auslassungen · The Omissions', year: '2026', place: 'Keller Theater Frankfurt',
       role: 'Regie & Konzept', playwright: 'Mahdi Ziachamani',
       text: 'A mother who carries her past inside her, and a daughter who lives entirely in the here and now. Told through repetition, silence and broken-off conversations, Hazfīyāt is about what stays unspoken between generations — a metaphor for collective forgetting and mental censorship inside a migrant family. In German & Farsi with German surtitles.',
-      awards: ['Best play — international competition, 36th Fajr International Theatre Festival', 'Funded by Kulturamt Frankfurt am Main'],
+      awards: ['Best theatre text — international competition, 36th Fajr International Theatre Festival', 'Funded by Kulturamt Frankfurt am Main'],
       credits: [
         ['Text', 'Mahdi Ziachamani'], ['Regie & Konzept', 'Izad Safaeiyan'],
-        ['Cast', 'Nazafarin Kazemi (Mama) · Mina Mahdyar (Schima) · Khashayar Valizadeh Aslani (Philipp)'],
-        ['Music', 'Sam Eyvaz'], ['Costume', 'Amirabbas Mirzaei'], ['Regieassistenz', 'Khashayar Valizadeh Aslani'],
+        ['Cast', 'Nazafarin Kazemi (Mama) · Mina Mahdyar (Shima) · Khashayar Valizadeh Aslani (Philippo)'],
+        ['Music', 'Sam Eyvaz'], ['Costume', 'Amirabbas Mirzaei · Jalil Yousefi Nezhad'], ['Regieassistenz', 'Khashayar Valizadeh Aslani'],
         ['Dramaturgie', 'Mel Brinkmann'], ['Production', 'Gilberto Ferreira'], ['Graphic design', 'Amin Zahiri'],
         ['Photos', 'Talisa Frenschkowski · Saber Sharifi']
       ],
       trailer: 'Zo5ai-FMaJA',
       cover: 'hz-06-schima-philipp.jpg',
       images: [
-        ['hz-02-mama-lying.jpg', 'Mama lying, Schima behind — surtitles above · Photo: Talisa Frenschkowski'],
-        ['hz-01-schima-tears.jpg', 'Mama behind the sofa, Schima in tears'],
-        ['hz-03-embrace.jpg', 'Schima and Mama, close together'],
-        ['hz-04-sofa-trio.jpg', 'Schima and Philipp on the sofa, Mama behind'],
-        ['hz-05-philipp-door.jpg', 'Khashayar Valizadeh Aslani as Philipp'],
-        ['hz-06-schima-philipp.jpg', 'Schima and Philipp on the sofa'],
+        ['hz-02-mama-lying.jpg', 'Mama lying, Shima behind — surtitles above · Photo: Talisa Frenschkowski'],
+        ['hz-01-schima-tears.jpg', 'Mama behind the sofa, Shima in tears'],
+        ['hz-03-embrace.jpg', 'Shima and Mama, close together'],
+        ['hz-04-sofa-trio.jpg', 'Shima and Philippo on the sofa, Mama behind'],
+        ['hz-05-philipp-door.jpg', 'Khashayar Valizadeh Aslani as Philippo'],
+        ['hz-06-schima-philipp.jpg', 'Shima and Philippo on the sofa'],
         ['hz-07-surtitles.jpg', '„Wenn du mich vermisst, warum kommst du nicht hoch?“'],
-        ['hz-08-mama-gesture.jpg', 'Mama and Schima on the sofa'],
-        ['hz-09-side-by-side.jpg', 'Philipp, Mama and Schima side by side · Photo: Talisa Frenschkowski'],
-        ['hz-10-mama-door.jpg', 'Mama at the door, Philipp and Schima on the sofa'],
-        ['hz-11-philipp-front.jpg', 'Philipp in the foreground, Mama and Schima behind'],
-        ['hz-12-door.jpg', 'Schima and Mama at the door · Photo: Saber Sharifi'],
-        ['hz-13-schima-close.jpg', 'Mina Mahdyar as Schima · Photo: Saber Sharifi'],
+        ['hz-08-mama-gesture.jpg', 'Mama and Shima on the sofa'],
+        ['hz-09-side-by-side.jpg', 'Philippo, Mama and Shima side by side · Photo: Talisa Frenschkowski'],
+        ['hz-10-mama-door.jpg', 'Mama at the door, Philippo and Shima on the sofa'],
+        ['hz-11-philipp-front.jpg', 'Philippo in the foreground, Mama and Shima behind'],
+        ['hz-12-door.jpg', 'Shima and Mama at the door · Photo: Saber Sharifi'],
+        ['hz-13-schima-close.jpg', 'Mina Mahdyar as Shima · Photo: Saber Sharifi'],
         ['hz-14-mama.jpg', 'Nazafarin Kazemi as Mama · Photo: Saber Sharifi'],
         ['hz-15-set.jpg', 'The set — a door, a sofa, a small table, a glass of water'],
         ['hz-16-curtain-call.jpg', 'Curtain call with the whole ensemble · Photo: Saber Sharifi']
@@ -169,7 +169,7 @@ window.SITE = (function () {
       { date: '09.2026', title: 'Hazfīyāt — Die Auslassungen', meta: 'Text Mahdi Ziachamani · Keller Theater Frankfurt', role: 'Regie & Konzept', type: 'director', gallery: 'hazfiyat' },
       { date: '2026', title: 'FIREKEEPER', meta: 'Film production', role: 'Regieassistenz', type: 'asst' }
     ]},
-    { years: '2024 – 2025', title: 'Stadttheater Gießen · Season 24/25', items: [
+    { years: '2023 – 2025', title: 'Stadttheater Gießen', items: [
       { date: '06.2025', title: 'Etwas kommt mir bekannt vor', meta: 'Text Allex (Liat) Fassberg · Stadttheater Gießen', role: 'Director', type: 'director', gallery: 'etwas' },
       { date: '04.2025', title: 'Generation Arbeit', meta: 'Regie Tamó Gvenetadze', role: 'Regieassistenz & Abendspielleitung', type: 'asst', href: 'https://stadttheater-giessen.de/de/veranstaltungen/stuecke/generation-arbeit-at/' },
       { date: '2025', title: 'Fifty Degrees of Now', meta: 'Regie Simone Sterr', role: 'Regieassistenz & Abendspielleitung', type: 'asst', href: 'https://stadttheater-giessen.de/en/events/plays/fifty-degrees-of-now' },
@@ -197,7 +197,6 @@ window.SITE = (function () {
   /* Film & video. cat: stage | move | film. yt = YouTube id (plays in the screen). href = external link */
   var films = [
     { title: 'Hazfīyāt', sub: 'Die Auslassungen', label: 'Trailer', cat: 'stage', meta: 'Keller Theater Frankfurt · 2026', desc: 'The trailer after the premiere. A mother, a daughter and everything left unsaid — repetition, silence and broken-off conversations, in German & Farsi.', yt: 'Zo5ai-FMaJA', thumb: I + 'yt-Zo5ai-FMaJA.jpg' },
-    { title: 'Hazfīyāt', sub: 'Documentation', label: 'Documentation', cat: 'stage', meta: 'Keller Theater Frankfurt · 2026', desc: 'The production documented — the room, the sofa, the door and three figures who slowly erase one another.', yt: 'kbn1w-YP4nI', thumb: I + 'yt-kbn1w-YP4nI.jpg' },
     { title: 'Hazfīyāt', sub: 'Before the premiere', label: 'Teaser', cat: 'stage', meta: 'Instagram · 2026', desc: 'The teaser released before the premiere in Frankfurt.', href: 'https://www.instagram.com/reel/DcdiKHOC6Lu/', thumb: I + 'hz-07-surtitles.jpg' },
     { title: 'Laura García Aguilera', label: 'Dance teaser', cat: 'move', meta: '4K · @laura_garcia_aguilera', desc: 'Dance in the open air, right among the audience — children on the asphalt, a body on the ground, the street as a stage. Shot close, in 4K.', yt: 'gupoUc9-iy8', thumb: I + 'yt-gupoUc9-iy8.jpg' },
     { title: 'Max', label: 'Dance teaser', cat: 'move', meta: 'Dance · aerial silk', desc: 'Red light, black space and an aerial silk — a dance teaser built from shadow, tension and release.', yt: 'uB9FoXONBIc', thumb: I + 'yt-uB9FoXONBIc.jpg' },
